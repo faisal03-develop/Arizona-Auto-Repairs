@@ -1,0 +1,27 @@
+{
+  "name": "Arizona Auto Repairs Workshop",
+  "checked_on": "2026-12-28",
+  "phone": "+971506777994",
+  "phone_display": "+971 50 677 7994",
+  "whatsapp": "+971506777994",
+  "address": "11/2, 22 Street, Industrial Area 2, Sharjah, UAE. Google plus code 896V+FXW",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=896V%2BFXW%20Sharjah",
+  "timezone": "Asia/Dubai",
+  "hours": {
+    "mon": [["08:00", "13:00"], ["16:00", "19:30"]],
+    "tue": [["08:00", "13:00"], ["16:00", "19:30"]],
+    "wed": [["08:00", "13:00"], ["16:00", "19:30"]],
+    "thu": [["08:00", "13:00"], ["16:00", "19:30"]],
+    "fri": [],
+    "sat": [["08:00", "13:00"], ["16:00", "19:30"]],
+    "sun": [["08:00", "13:00"], ["16:00", "19:30"]]
+  },
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "google": {
+    "rating": 4.9,
+    "reviews": 622
+  }
+}
